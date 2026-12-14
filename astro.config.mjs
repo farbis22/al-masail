@@ -45,19 +45,19 @@ export default defineConfig({
         },
         {
           label: 'ইবাদত (Ibadah)',
-          autogenerate: { directory: 'ibadah' },
+          items: [{ autogenerate: { directory: 'ibadah' } }],
         },
         {
           label: 'লেনদেন ও কর্মজীবন (Muamalat)',
-          autogenerate: { directory: 'muamalat' },
+          items: [{ autogenerate: { directory: 'muamalat' } }],
         },
         {
           label: 'পরিবার ও সমাজ (Family & Social)',
-          autogenerate: { directory: 'family' },
+          items: [{ autogenerate: { directory: 'family' } }],
         },
         {
           label: 'আধুনিক ও ডিজিটাল জীবন (Modern Life)',
-          autogenerate: { directory: 'modern' },
+          items: [{ autogenerate: { directory: 'modern' } }],
         },
       ],
     }),
